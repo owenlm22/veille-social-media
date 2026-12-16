@@ -1,0 +1,21 @@
+{
+  "heure_debut": 12,
+  "heure_fin": 23,
+  "duree_max_minutes": 120,
+  "charge_max": 6.0,
+  "batterie_min_pct": 30,
+  "videos_par_compte": 30,
+  "age_min_jours_verdict": 3,
+  "age_max_jours_transcription": 120,
+  "seuil_marche": 1.5,
+  "accroche_secondes": 5,
+  "complete_max_secondes": 180,
+  "heure_souple": 20,
+  "charge_max_soir": 9.0,
+  "part_min_sujet": 0.25,
+  "instagram_reels_premier_releve": 20,
+  "instagram_reels_releve": 8,
+  "instagram_jours_entre_releves": 7,
+  "instagram_vues_retenue": 500000,
+  "apify_plafond_usd": 4.5
+}
